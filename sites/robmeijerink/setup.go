@@ -29,7 +29,7 @@ func home(c fiber.Ctx) error {
       "mainEntity": {
         "@type": "Person",
         "name": "Rob Meijerink",
-        "jobTitle": "Freelance Senior Software Engineer · Full Stack",
+        "jobTitle": "Senior Software Engineer · Full Stack",
         "url": "https://robmeijerink.nl",
         "image": "https://robmeijerink.nl/assets/img/og-rob-meijerink.jpg",
         "knowsAbout": [
@@ -56,14 +56,11 @@ func home(c fiber.Ctx) error {
         ],
         "worksFor": {
           "@type": "Organization",
-          "name": "Solvalutions",
-          "url": "https://solvalutions.nl"
+          "name": "Visma"
         },
         "sameAs": [
           "https://linkedin.com/in/robm89",
-          "https://github.com/robmeijerink",
-          "https://solvalutions.nl",
-          "https://solvalutions.com"
+          "https://github.com/robmeijerink"
         ]
       }
     }
@@ -71,9 +68,9 @@ func home(c fiber.Ctx) error {
 	`)
 
 	return web.Render(c, "home", fiber.Map{
-		"Title":           "Freelance Senior Software Engineer · Full Stack | Rob Meijerink",
-		"MetaDescription": "Freelance full stack developer inhuren. Bedrijfssoftware, API's en koppelingen in Laravel, Vue, TypeScript, Go en Rust, betrouwbaar live met CI/CD.",
-		"Keywords":        "Freelance, ZZP, Full Stack Developer, Software Engineer, inhuren, PHP, Laravel, Vue.js, React, TypeScript, API, koppelingen, automatisering, Go, Golang, Rust, Python, DevOps, CI/CD, Docker, Kubernetes, B2B",
+		"Title":           "Senior Software Engineer · Full Stack | Rob Meijerink",
+		"MetaDescription": "Senior full stack developer. Bedrijfssoftware, API's en koppelingen in Laravel, Vue, TypeScript, Go en Rust, betrouwbaar live met CI/CD.",
+		"Keywords":        "Tech Lead, Full Stack Developer, Software Engineer, PHP, Laravel, Vue.js, React, TypeScript, API, koppelingen, automatisering, Go, Golang, Rust, Python, DevOps, CI/CD, Docker, Kubernetes",
 		"StructuredData":  jsonLd + faqStructuredData(faqItems),
 		"FAQ":             faqItems,
 	})
@@ -101,7 +98,7 @@ func work(c fiber.Ctx) error {
 	  "mainEntity": {
 	    "@type": "Person",
 	    "name": "Rob Meijerink",
-	    "jobTitle": "Freelance Senior Software Engineer · Full Stack",
+	    "jobTitle": "Senior Software Engineer · Full Stack",
 	    "url": "https://robmeijerink.nl",
 	    "knowsAbout": [
 	      "Full stack development",
@@ -127,14 +124,11 @@ func work(c fiber.Ctx) error {
 	    ],
 	    "worksFor": {
 	      "@type": "Organization",
-	      "name": "Solvalutions",
-	      "url": "https://solvalutions.nl"
+	      "name": "Visma"
 	    },
 	    "sameAs": [
 	      "https://linkedin.com/in/robm89",
-	      "https://github.com/robmeijerink",
-	      "https://solvalutions.nl",
-	      "https://solvalutions.com"
+	      "https://github.com/robmeijerink"
 	    ]
 	  }
 	}
@@ -142,9 +136,9 @@ func work(c fiber.Ctx) error {
 	`)
 
 	return web.Render(c, "work", fiber.Map{
-		"Title":           "Freelance Full Stack Developer inhuren | Rob Meijerink",
-		"MetaDescription": "Senior full stack developer inhuren: backends en API's in PHP/Laravel, Go en Rust, frontends in Vue en React, koppelingen en betrouwbare releases.",
-		"Keywords":        "Freelance, Full Stack Developer, Software Engineer, inhuren, Ervaring, CV, ZZP, API, koppelingen, DevOps, Systeem Architectuur, Domain Driven Design, Event Sourcing, Rust, Go, Golang, Python, PHP, Laravel, TypeScript, Vue.js, Kubernetes, Terraform, GitOps, CI/CD",
+		"Title":           "Senior Full Stack Developer: expertise en loopbaan | Rob Meijerink",
+		"MetaDescription": "Senior full stack developer: backends en API's in PHP/Laravel, Go en Rust, frontends in Vue en React, koppelingen en betrouwbare releases.",
+		"Keywords":        "Full Stack Developer, Software Engineer, Tech Lead, Ervaring, CV, API, koppelingen, DevOps, Systeem Architectuur, Domain Driven Design, Event Sourcing, Rust, Go, Golang, Python, PHP, Laravel, TypeScript, Vue.js, Kubernetes, Terraform, GitOps, CI/CD",
 		"StructuredData":  jsonLd,
 	})
 }

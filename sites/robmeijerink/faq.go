@@ -12,12 +12,12 @@ type faqItem struct {
 
 var faqItems = []faqItem{
 	{
-		Question: "Wat voor opdrachten pak je op?",
-		Answer:   "Vooral full stack werk aan bedrijfssoftware, API's en koppelingen. Ik versterk teams die vastlopen op techniek of op de hoeveelheid werk. Ook pak ik complexe business cases zelfstandig op en werk ik als onderaannemer voor bureaus.",
+		Question: "Waar werk je het liefst aan?",
+		Answer:   "Vooral full stack werk aan bedrijfssoftware, API's en koppelingen. Ik help teams die vastlopen op techniek of op de hoeveelheid werk en pak complexe business cases zelfstandig op.",
 	},
 	{
 		Question: "Adviseer je alleen, of bouw je ook zelf?",
-		Answer:   "Beide: ik adviseer over architectuur en werk hands-on mee in je team. Full stack, en ik zet het zelf betrouwbaar live met CI/CD.",
+		Answer:   "Beide: ik adviseer over architectuur en werk hands-on mee in het team. Full stack, en ik zet het zelf betrouwbaar live met CI/CD.",
 	},
 	{
 		Question: "Kun je meewerken aan bestaande projecten?",
@@ -40,20 +40,8 @@ var faqItems = []faqItem{
 		Answer:   "Eerst luisteren, daarna mijn afweging uitleggen. Beargumenteerde andere inzichten zijn welkom. Samen werken we de use case uit en zoeken we de beste optie.",
 	},
 	{
-		Question: "Hoe kan mijn team zonder jou verder?",
-		Answer:   "Ik lever duidelijke, geteste code met complete documentatie. Daarnaast leg ik in een gesprek uit hoe het in elkaar zit en ben ik daarna beschikbaar voor vragen.",
-	},
-	{
-		Question: "Wanneer kun je starten, en hoe werken we samen?",
-		Answer:   "Dat hangt af van mijn lopende opdrachten. Stuur me een bericht, dan hoor je binnen een werkdag wanneer ik kan starten. Er is geen vast minimum. Ik werk remote, hybride of op locatie, en we leggen de afspraken vooraf schriftelijk vast.",
-	},
-	{
-		Question: "Wat is het verschil tussen jou en Solvalutions?",
-		Answer:   "Via robmeijerink.nl huur je mij in voor je team, op uurbasis. Solvalutions is mijn bedrijf voor afgebakende projecten met een vaste prijs per fase. In beide gevallen werk je direct met mij.",
-	},
-	{
-		Question: "Voldoe je aan de Wet DBA?",
-		Answer:   "Ja. Ik werk als zelfstandige en autonoom: ik bepaal zelf hoe en wanneer ik mijn werk uitvoer, zonder gezag van de opdrachtgever. De afspraken leggen we vooraf schriftelijk vast.",
+		Question: "Hoe zorg je dat een team zonder jou verder kan?",
+		Answer:   "Ik lever duidelijke, geteste code met complete documentatie. Daarnaast leg ik in een gesprek uit hoe het in elkaar zit.",
 	},
 }
 

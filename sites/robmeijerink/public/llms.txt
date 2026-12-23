@@ -1,31 +1,29 @@
 # Rob Meijerink
 
-> Rob Meijerink is een freelance Senior Software Engineer (full stack, ZZP) uit Zutphen, Nederland, met meer dan 15 jaar ervaring. Hij bouwt en moderniseert bedrijfssoftware, koppelt systemen aan elkaar en automatiseert handwerk, en zet het zelf betrouwbaar live met CI/CD. Backends en API's bouwt hij in Rust of Go waar performance en voorspelbaar gedrag onder druk tellen, en in PHP/Laravel voor snelle en gebruiksvriendelijke bedrijfsapplicaties. Hij is inzetbaar in bestaande development teams, remote, hybride of op locatie.
+> Rob Meijerink is senior software engineer (full stack) uit Zutphen, Nederland, met meer dan 15 jaar ervaring. Hij bouwt en moderniseert bedrijfssoftware, koppelt systemen aan elkaar en automatiseert handwerk, en zet het zelf betrouwbaar live met CI/CD. Backends en API's bouwt hij in Rust of Go waar performance en voorspelbaar gedrag onder druk tellen, en in PHP/Laravel voor snelle en gebruiksvriendelijke bedrijfsapplicaties.
 
-Deze site (robmeijerink.nl) is het persoonlijke profiel van Rob als freelance developer voor teams en organisaties die een ervaren developer willen inhuren. Voor afgebakende projecten met een vaste prijs per fase (websites, koppelingen, automatisering, maatwerksoftware voor MKB) werkt Rob onder zijn bedrijfsnaam Solvalutions: https://solvalutions.nl (Nederlands) en https://solvalutions.com (Engels).
+Deze site (robmeijerink.nl) is het persoonlijke profiel van Rob: wat hij doet, hoe hij werkt, waar hij goed in is en zijn loopbaan.
 
 ## Pagina's
 
-- [Home](https://robmeijerink.nl/): werkwijze in teams, specialisaties, open source projecten en veelgestelde vragen over samenwerken.
+- [Home](https://robmeijerink.nl/): werkwijze in teams, specialisaties, open source projecten en veelgestelde vragen.
 - [Expertise](https://robmeijerink.nl/expertise): specialisaties per vakgebied, gebruikte technieken en loopbaan.
 
 ## Profiel in het kort
 
 - Naam: Rob Meijerink
-- Rol: Freelance Senior Software Engineer (full stack), via zijn bedrijf Solvalutions
+- Rol: Senior Software Engineer (full stack); sinds 2026 Tech Lead bij Visma
 - Ervaring: 15+ jaar
-- Beschikbaarheid: beschikbaar voor freelance projecten; de eerstvolgende startperiode staat op de homepage. Inhuur via robmeijerink.nl is op uurbasis; afgebakende projecten met een vaste prijs per fase lopen via Solvalutions
 - Vestiging: Zutphen, Gelderland, Nederland
-- Werkvorm: remote, hybride of op locatie; als zelfstandige en autonoom (Wet DBA-proof), afspraken vooraf schriftelijk vastgelegd
-- Opdrachten: vooral full stack werk aan bedrijfssoftware, API's en koppelingen; development teams die vastlopen op techniek of op de hoeveelheid werk, extra capaciteit in een bestaand team, complexe business cases zelfstandig oppakken, en onderaanneming voor bureaus
+- Focus: vooral full stack werk aan bedrijfssoftware, API's en koppelingen; teams die vastlopen op techniek of op de hoeveelheid werk helpen en complexe business cases zelfstandig oppakken
 - Rol in een team: adviseert over architectuur én werkt hands-on mee: full stack, met koppelingen en betrouwbare releases (CI/CD)
 
 ## Werkwijze in teams
 
 - Van meekijken naar aanpakken: eerst meekijken en leren hoe het team werkt, samen de kern van het probleem bepalen, daarna zelfstandig oppakken, rustig en stap voor stap.
 - Van business-eis naar techniek: wat het bedrijf nodig heeft vertalen naar schaalbare techniek die past bij de fase van het product. Vaak een modulaire monoliet om snel te kunnen bewegen; groeit het platform of team, dan gecontroleerd opsplitsen naar microservices.
-- Bedrijfskritische systemen blijven draaien terwijl ze verbeterd worden. Na de opdracht staat het team sterker: developers groeien mee en blijven gemotiveerd.
-- Overdracht: duidelijke, geteste code met complete documentatie, een uitleggesprek en daarna beschikbaar voor vragen.
+- Bedrijfskritische systemen blijven draaien terwijl ze verbeterd worden. Daarna staat het team sterker: developers groeien mee en blijven gemotiveerd.
+- Overdracht: duidelijke, geteste code met complete documentatie en een uitleggesprek.
 - Kwaliteit: automatische unit- en integratietests die via CI/CD-pipelines bij elke wijziging draaien voordat iets live gaat.
 
 Voorbeeld uit de praktijk: een team van 6 tot 10 developers kwam niet meer vooruit door technische complexiteit. De architectuur werd teruggebracht naar de basis, de CI/CD-pipelines rechtgetrokken en de code testbaar gemaakt. Daarna ging het team van wekelijks naar meerdere keren per week live, met aanzienlijk minder fouten in productie en beter schaalbare applicaties. Het project werd afgerond zoals gepland.
@@ -40,7 +38,8 @@ Voorbeeld uit de praktijk: een team van 6 tot 10 developers kwam niet meer vooru
 
 ## Loopbaan
 
-- 2025 – heden: Freelance Senior Software Engineer via Solvalutions. Bouw en modernisering van bedrijfssoftware, met onder meer koppelingen met SnelStart, MyParcel en Picqer en een multi-tenant platform in Go op Google Cloud. Hands-on in teams, met architectuuradvies en coaching van developers.
+- 2026 – heden: Tech Lead bij Visma. Technische leiding in een development team, met hands-on werk als full stack engineer.
+- 2025 – 2026: Freelance Senior Software Engineer via Solvalutions. Bouw en modernisering van bedrijfssoftware, met onder meer koppelingen met SnelStart, MyParcel en Picqer en een multi-tenant platform in Go op Google Cloud. Hands-on in teams, met architectuuradvies en coaching van developers.
 - 2020 – 2025: Senior Full Stack Engineer. Schaalbare PHP/Laravel-applicaties, transitie van handmatige deployments naar volledige CI/CD-automatisering, API-integraties en real-time dataverwerking.
 - 2015 – 2020: Junior / Medior Backend Web Developer. Backend-architecturen in Laravel en maatwerk WordPress-ecosystemen; specialisatie in Vue.js, TypeScript en Node.js.
 - 2007 – 2015: Linux HomeLab System Admin. Beheer van netwerk, NAS en gedeelde diensten; de basis voor automatisering en softwareontwikkeling.
@@ -59,12 +58,9 @@ Voorbeeld uit de praktijk: een team van 6 tot 10 developers kwam niet meer vooru
 - Telefoon en WhatsApp: +31 6 49 69 13 74 (https://wa.me/31649691374)
 - LinkedIn: https://linkedin.com/in/robm89
 - GitHub: https://github.com/robmeijerink
-- Reactie meestal binnen 1 werkdag. Een eerste gesprek ("een keer koffie drinken") is vrijblijvend.
-- Starten: verschilt per opdracht, er is geen vast minimum.
+- Reactie meestal binnen 1 werkdag. Een kop koffie of een belletje om te sparren kan altijd.
 
 ## Optional
 
 - [Volledige versie met alle veelgestelde vragen](https://robmeijerink.nl/llms-full.txt)
-- [Solvalutions (NL)](https://solvalutions.nl): Robs bedrijf voor MKB en logistiek: websites, koppelingen, automatisering en software op maat, vaste prijs per fase.
-- [Solvalutions (EN)](https://solvalutions.com): Engelstalige showcase van Solvalutions met high-performance cases in Rust en Go.
 - [Sitemap](https://robmeijerink.nl/sitemap.xml)
